@@ -1,6 +1,6 @@
 ## 准备工作
 
-* golang1.12版本
+* Golang1.12版本
 * NPM
 * MySQL
 * 安装工具 [packr](https://github.com/gobuffalo/packr) 
